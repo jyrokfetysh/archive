@@ -752,6 +752,71 @@ window.CATALOG = {
       ],
       cover: "pages/waifu-quest/cover-mvwvv95d199m.jpg",
       telegraphManaged: true
+    },
+    {
+      id: "pekarska-diuzhyna",
+      title: "Пекарська Дюжина",
+      cover: "pages/pekarska-diuzhyna/cover-mxdkyiran773.jpg",
+      author: "sweetdreamcoffe",
+      artist: "sweetdreamcoffe",
+      telegramTranslator: "Jyrok_Fetysh",
+      type: "oneshot",
+      status: "completed",
+      year: "2026",
+      readingMode: "vertical",
+      tags: [
+        "Фідеризм",
+        "Набір ваги",
+        "Жіночий набір ваги",
+        "Переїдання",
+        "Годування",
+        "Пишні форми",
+        "SSBBW"
+      ],
+      chapters: [
+        {
+          number: 1,
+          date: "2026-12-07",
+          pages: [
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-001.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-002.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-003.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-004.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-005.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-006.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-007.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-008.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-009.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-010.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-011.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-012.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-013.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-014.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-015.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-016.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-017.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-018.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-019.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-020.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-021.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-022.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-023.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-024.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-025.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-026.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-027.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-028.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-029.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-030.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-031.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-032.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-033.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-034.png",
+            "pages/pekarska-diuzhyna/1/mxdkyiran773-035.png"
+          ]
+        }
+      ],
+      releaseAt: "2026-12-25T12:00:00.000Z"
     }
   ]
 };
