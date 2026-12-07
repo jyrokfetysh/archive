@@ -759,7 +759,7 @@ window.CATALOG = {
       cover: "pages/pekarska-diuzhyna/cover-mxdkyiran773.jpg",
       author: "sweetdreamcoffe",
       artist: "sweetdreamcoffe",
-      telegramTranslator: "Jyrok_Fetysh",
+      telegramTranslator: "marko",
       type: "oneshot",
       status: "completed",
       year: "2026",
